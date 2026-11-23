@@ -60,8 +60,8 @@
   "title": "Alto Preço",
   "artist": "-",
   "key": "F#m",
-  "category": "",
-  "tags": ["adoração", "unidade"],
+  "category": "vigília",
+  "tags": ["adoração", "unidade", "vigília"],
   "melody": [
     ["", "INTRO"],
     ["", ""],
@@ -132,7 +132,7 @@
   "title": "Grande Amor",
   "artist": "-",
   "key": "A",
-  "category": "Adoração",
+  "category": "",
   "tags": ["adoração", "amor"],
   "melody": [
     ["", "Grande amor"],
@@ -167,7 +167,7 @@
   "title": "Direção",
   "artist": "-",
   "key": "C",
-  "category": "Adoração",
+  "category": "",
   "tags": ["confiança", "adoração"],
   "melody": [
     ["", "Se deixares que o Senhor seja tua direção,"],
@@ -198,7 +198,7 @@
   "title": "Vitórias",
   "artist": "-",
   "key": "D",
-  "category": "Adoração",
+  "category": "",
   "tags": ["vitória", "fé"],
   "melody": [
     ["", "INTRO"],
@@ -233,7 +233,7 @@
   "title": "O Que Os Olhos Nunca Viram",
   "artist": "-",
   "key": "G",
-  "category": "Adoração",
+  "category": "",
   "tags": ["fé", "promessa"],
   "melody": [
     ["", "INTRO"],
@@ -269,7 +269,7 @@
   "title": "Obedecer",
   "artist": "-",
   "key": "D",
-  "category": "Adoração",
+  "category": "",
   "tags": ["entrega", "obediência"],
   "melody": [
     ["", "Obedecer, servir a Deus"],
@@ -308,7 +308,7 @@
   "title": "Profecia",
   "artist": "-",
   "key": "Am",
-  "category": "Profético",
+  "category": "",
   "tags": ["volta de Jesus", "profecia"],
   "melody": [
     ["", "INTRO"],
@@ -348,7 +348,7 @@
   "title": "Rocha Eterna",
   "artist": "-",
   "key": "Dm",
-  "category": "Adoração",
+  "category": "",
   "tags": ["adoração", "confiança"],
   "melody": [
     ["", "Só tu nos fazes vencedores."],
@@ -374,7 +374,7 @@
   "title": "Sempre Vou Lembrar",
   "artist": "-",
   "key": "F",
-  "category": "Adoração",
+  "category": "",
   "tags": ["igreja", "fé", "renovo"],
   "melody": [
     ["", "Sempre vou lembrar da coragem, do amor,"],
@@ -412,7 +412,7 @@
   "title": "A Tua Graça Me Basta",
   "artist": "-",
   "key": "E",
-  "category": "Adoração",
+  "category": "",
   "tags": ["graça", "fé", "confiança"],
   "melody": [
     ["", "INTRO"],
@@ -452,7 +452,7 @@
   "title": "Uma Vez Mais",
   "artist": "-",
   "key": "G",
-  "category": "Adoração",
+  "category": "",
   "tags": ["gratidão", "louvor"],
   "melody": [
     ["", "Uma vez mais cantemos (glória ao Rei)"],
@@ -484,7 +484,7 @@
   "title": "Hoje Eu Descobri",
   "artist": "-",
   "key": "A",
-  "category": "Evangelização",
+  "category": "",
   "tags": ["salvação", "testemunho"],
   "melody": [
     ["", "INTRO"],
@@ -513,7 +513,7 @@
   "title": "Hoje Aqui",
   "artist": "-",
   "key": "D",
-  "category": "Adoração",
+  "category": "",
   "tags": ["adoração", "comunhão"],
   "melody": [
     ["", "INTRO"],
@@ -544,7 +544,7 @@
   "title": "Eis Que Abro a Porta",
   "artist": "-",
   "key": "A",
-  "category": "Ceia",
+  "category": "",
   "tags": ["ceia", "volta de Jesus"],
   "melody": [
     ["", "INTRO"],
@@ -584,7 +584,7 @@
   "title": "O Senhor É O Meu Pastor",
   "artist": "-",
   "key": "E",
-  "category": "Adoração",
+  "category": "",
   "tags": ["salmos", "volta de Jesus"],
   "melody": [
     ["", "INTRO"],
@@ -620,7 +620,7 @@
   "title": "Brevemente",
   "artist": "-",
   "key": "C",
-  "category": "Volta de Jesus",
+  "category": "",
   "tags": ["arrebatamento", "esperança"],
   "melody": [
     ["", "Brevemente toda luta terá fim"],
@@ -655,7 +655,7 @@
   "title": "Senhor, Quem São Aqueles?",
   "artist": "-",
   "key": "D",
-  "category": "Volta de Jesus",
+  "category": "",
   "tags": ["céu", "salvação"],
   "melody": [
     ["", "Senhor, quem são aqueles"],
@@ -685,7 +685,7 @@
   "title": "Abre o Coração",
   "artist": "-",
   "key": "G",
-  "category": "Evangelização",
+  "category": "",
   "tags": ["salvação", "entrega"],
   "melody": [
     ["", "Abre o coração, deixa o Senhor entrar"],
@@ -714,7 +714,7 @@
   "title": "Pai Reunidos Estamos",
   "artist": "-",
   "key": "G#",
-  "category": "Adoração",
+  "category": "",
   "tags": ["adoração", "gratidão"],
   "melody": [
     ["", "Pai reunidos estamos pra te adorar"],
@@ -772,7 +772,7 @@
   "title": "Deus",
   "artist": "-",
   "key": "G#",
-  "category": "Adoração",
+  "category": "",
   "tags": ["adoração", "louvor"],
   "melody": [
     ["", "Deus! Deus! Deus!"],
@@ -819,7 +819,7 @@
   "title": "Jesus, Somente Tu",
   "artist": "-",
   "key": "G",
-  "category": "Adoração",
+  "category": "",
   "tags": ["adoração", "consagração"],
   "melody": [
     ["", "Jesus, somente tu"],
@@ -844,7 +844,7 @@
   "title": "Desde o Dia",
   "artist": "-",
   "key": "G",
-  "category": "Evangelização",
+  "category": "",
   "tags": ["testemunho", "salvação"],
   "melody": [
     ["", "Desde o dia em que aceitei Jesus,"],
@@ -869,7 +869,7 @@
   "title": "Confia e Ora",
   "artist": "-",
   "key": "D#",
-  "category": "Oração",
+  "category": "",
   "tags": ["oração", "confiança"],
   "melody": [
     ["", "Confia e ora"],
@@ -902,7 +902,7 @@
   "title": "Deus Escolheu Te Amar",
   "artist": "-",
   "key": "A",
-  "category": "Evangelização",
+  "category": "",
   "tags": ["amor", "salvação"],
   "melody": [
     ["", "Deus escolheu te amar"],
@@ -931,7 +931,7 @@
   "title": "Cordeiro de Deus",
   "artist": "-",
   "key": "C",
-  "category": "Ceia",
+  "category": "",
   "tags": ["cordeiro", "sacrifício", "salvação"],
   "melody": [
     ["", "Teu Santo Filho sem pecar"],
