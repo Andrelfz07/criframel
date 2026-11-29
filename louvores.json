@@ -88,6 +88,53 @@
     ["E F# G# B C# B C# A", "Unidos iremos andar"]
   ]
 },
+   {
+  "number": 16,
+  "title": "Maravilhoso ",
+  "artist": "-",
+  "key": "F#m",
+  "category": "Vigilia",
+  "tags": ["vigília"],
+  "melody": [
+    ["", "INTRO"],
+    ["D# D A# G A# | G C A# D#", ""],
+    ["D# D A# G A# | C A# G D# D# C D# F G A#", ""],
+
+    ["D# D# F G | G G G F D# D# ", "Emanuel, Deus que conosco está"],
+    ["D# F G | G G A# G F D# D#", "Maravilhas ele quer operar"],
+    ["F G G# G# C G# G F D# F", "No deserto Deus fez descer o maná"],
+    ["F G G# G# G F D# F", "Ele nada deixou faltar"],
+    ["", ""],
+    ["D# D# F G | G G G F D# D# ", "Ele quer, hoje, te alimentar"],
+    ["D# F G | G G A# G F D# D#", "Com a palavra viva que sai do altar"],
+    ["F G G# G# C G# G F D# F", "Basta abrir teu coração"],
+    ["F G G# G# G F D# F", "E a Jesus te entregar"],
+    ["", "CORO"],
+    ["A# A# A# A# G# G A# A# D# D D# C A# G#", "Maravilhoso, meu Deus é maravilhoso"],
+    ["C C C C A# D# D# | A# A# C G# G F  G F G F D#", "Grandes coisas ele faz, porque ele é Deus. Maravilhoso"],
+
+    ["D# D A# G A# | G C A# D#", ""],
+    ["D# D A# G A# | C A# G D# D# C D# F G A#", ""],
+
+    ["D# D# F G | G G G F D# D# ", "Jesus Cristo venceu a cruz por mim"],
+    ["D# F G | G G A# G F D# D#", "Dando vida, paz e perdão sem fim"],
+    ["F G G# G# C G# G F D# F", "Ele é o cordeiro santo"],
+    ["F G G# G# G F D# F", "Ele veio nos salvar"],
+    ["", ""],
+    ["D# D# F G | G G G F D# D# ", "Não demores para Jesus aceitar"],
+    ["D# F G | G G A# G F D# D#", "Ele pode agora mesmo voltar"],
+    ["F G G# G# C G# G F D# F", "Dá a ele a tua vida então"],
+    ["F G G# G# G F D# F", "Lhe rendendo o coração"], 
+    
+    ["", "CORO"],
+    ["A# A# A# A# G# G A# A# D# D D# C A# G#", "Maravilhoso, meu Deus é maravilhoso"],
+    ["C C C C A# D# D# | A# A# C G# G F  G F G F D#", "Grandes coisas ele faz, porque ele é Deus. Maravilhoso"], 
+    ["D#| F# F D#| D#", "Eu não vou deixar de te adorar"],
+    ["D# F# G F#", "Teu nome incomparavel voub louvar. Jesus"],
+    ["B B B B A G# B B E D# E C# B A", "Maravilhoso, meu Deus é maravilhoso"],
+    ["C# C# C# C# B E E | B B C# B A G# F#", "Grandes coisas ele faz, porque ele é Deus. Maravilhoso"],    
+    ["C# C# C# C# B E E | B B C# B A G# F#| G# F# G# F# E", "Grandes coisas ele faz, porque ele é Deus. Maravilhoso"],    
+},
   {
   "number": 20,
   "title": "Amor Incondicional",
