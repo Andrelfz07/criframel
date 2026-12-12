@@ -22,7 +22,7 @@ O catalogo fica em `louvores.json`. Para adicionar um louvor, acrescente um novo
 - `artist`: autor, grupo ou ministerio.
 - `key`: tonalidade original. Use `C`, `D`, `E`, `F`, `G`, `A` ou `B`.
 - `category`: categoria exibida no catalogo.
-- `tags`: use `recentes`, `calmos` e/ou `celebracao` para os filtros existentes.
+- `tags`: use `recentes` para o filtro de recentes; para as coleções, informe `vigília`, `casamento T&L` ou `casamento D&J` (com ou sem acentos). O filtro também considera o campo `category`.
 - `melody`: lista de pares `[notas, letra]`. Separe as notas com dois espacos, por exemplo `C  D  E`.
 
 Depois de editar o JSON, recarregue a pagina. O navegador precisa abrir o projeto por um servidor local para que `louvores.json` seja carregado. No terminal, dentro desta pasta, execute:

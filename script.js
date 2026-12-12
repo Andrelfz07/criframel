@@ -2,7 +2,7 @@ let songs = [];
 const list = document.querySelector('#song-list');
 const dialog = document.querySelector('#song-dialog');
 let currentSong = songs[0];
-let currentFilter = '';
+let currentFilter = 'recentes';
 let fontSize = 16;
 const noteNames = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
 const bflatNames = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
@@ -20,6 +20,16 @@ function setTheme(isDark) {
 
 function normalizeText(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+}
+
+function normalizeFilterValue(value) {
+  return normalizeText(value).replace(/[^a-z0-9]/g, '');
+}
+
+function updateActiveFilter() {
+  document.querySelectorAll('.chip').forEach(chip => {
+    chip.classList.toggle('active', chip.dataset.filter === currentFilter);
+  });
 }
 
 function saveFavorites() {
@@ -121,8 +131,13 @@ function renderSongs() {
   const query = normalizeText(document.querySelector('#search-input').value);
   const visible = songs.filter(song => {
     const searchableText = normalizeText(`${song.number} ${song.title} ${song.artist} ${song.melody.flat().join(' ')}`);
-const matchesFilter = currentFilter === 'favoritos' ? favorites.has(song.title) : !currentFilter || song.tags.includes(currentFilter);
-return (!query || searchableText.includes(query)) && matchesFilter;
+    const filterValues = [song.category, ...song.tags].map(normalizeFilterValue);
+    const matchesFilter = currentFilter === 'favoritos'
+      ? favorites.has(song.title)
+      : !currentFilter
+        || filterValues.includes(normalizeFilterValue(currentFilter))
+        || (currentFilter.startsWith('casamento-') && filterValues.includes('casamento'));
+    return (!query || searchableText.includes(query)) && matchesFilter;
   });
   list.innerHTML = visible.map(song => `<button class="song-card" data-index="${songs.indexOf(song)}"><span class="song-number">${String(song.number).padStart(2, '0')}</span><span class="song-card-info"><span class="song-title">${song.title}</span><span class="song-meta">${song.category} · [${song.key}]</span></span><span class="song-key">${song.key}</span></button>`).join('');
   document.querySelector('#result-count').textContent = `${visible.length} ${visible.length === 1 ? 'melodia' : 'melodias'}`;
@@ -142,9 +157,13 @@ function openSong(song) {
 }
 
 document.querySelector('#search-input').addEventListener('input', renderSongs);
-document.querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => { currentFilter = chip.dataset.filter; document.querySelectorAll('.chip').forEach(item => item.classList.toggle('active', item.data-filter === currentFilter)); renderSongs(); }));
-document.querySelector('#clear-filters').addEventListener('click', () => { currentFilter = ''; document.querySelectorAll('.chip').forEach(item => item.classList.remove('active')); renderSongs(); });
-document.querySelector('#reset-search').addEventListener('click', () => { document.querySelector('#search-input').value = ''; currentFilter = ''; document.querySelectorAll('.chip').forEach(item => item.classList.remove('active')); renderSongs(); });
+document.querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
+  currentFilter = chip.dataset.filter;
+  updateActiveFilter();
+  renderSongs();
+}));
+document.querySelector('#clear-filters').addEventListener('click', () => { currentFilter = ''; updateActiveFilter(); renderSongs(); });
+document.querySelector('#reset-search').addEventListener('click', () => { document.querySelector('#search-input').value = ''; currentFilter = ''; updateActiveFilter(); renderSongs(); });
 document.querySelector('#close-dialog').addEventListener('click', () => dialog.close());
 document.querySelector('#favorite-dialog').addEventListener('click', event => {
   if (favorites.has(currentSong.title)) favorites.delete(currentSong.title);
@@ -165,7 +184,7 @@ document.querySelector('#instrument-select').addEventListener('change', renderLy
 document.querySelector('a[href="#favoritos"]').addEventListener('click', event => {
   event.preventDefault();
   currentFilter = 'favoritos';
-  document.querySelectorAll('.chip').forEach(item => item.classList.toggle('active', item.dataset.filter === currentFilter));
+  updateActiveFilter();
   renderSongs();
   document.querySelector('#songs-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
