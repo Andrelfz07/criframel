@@ -88,6 +88,33 @@
     ["E F# G# B C# B C# A", "Unidos iremos andar"]
   ]
 },
+    {
+  "number": 15,
+  "title": "Tu és santo",
+  "artist": "-",
+  "key": "G",
+  "category": "Vigilia",
+  "tags": ["vigília"],
+  "melody": [
+    ["", "INTRO"],
+    ["", ""],
+    ["B B A B C B A B   B A B C B A G F# G G A", "2X"],
+    ["B A G D| B A G D| C B A E| C B A E| G A B A", "Tu és santo, poderoso, tu és digno, de adoração"],
+    ["B A G D| B A G D| C B A E| C B A E| F# F# G G", "Eu te sirvo, eu te ouço, para sempre, te amarei"],
+    ["", "Coro"],
+    ["G G F# G G| G G F# G G| G G F# G G   G A B A G", "Voz crianças"],
+    ["D D G  D D G  D D G  E D A# A G", "Voz adultos"],
+    ["G D D B A| G D D B A G G", "Principe da paz, só por ele eu viverei"],
+    ["", "Repetir louvor"],
+    ["", "Intrumental"],
+    ["F# E E D B E  D D E E", "2X"],
+    ["", "repetir coro"],
+    ["F# E E D B E  D D E E", "2X"],
+    ["", "Final Intrumental"],
+    ["F# E E D B E  D D E E", "2X"],
+    ["F# F# G G", ""],
+  ]
+},
    {
   "number": 16,
   "title": "Maravilhoso ",
